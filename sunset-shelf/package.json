@@ -1,0 +1,13 @@
+{
+  "name": "sunset-shelf-ui",
+  "private": true,
+  "scripts": {
+    "build:ui": "esbuild ui/components.js --bundle --minify --legal-comments=eof --format=esm --outfile=web/vendor/components.js"
+  },
+  "dependencies": {
+    "@awesome.me/webawesome": "3.15.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

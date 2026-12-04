@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Recipes, book reviews, and journal entries from Sunset Shelf.">
+  <title>Sunset Shelf</title>
+  <link rel="stylesheet" href="/vendor/components.css">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/vendor/components.js"></script>
+  <script src="/filters.js" defer></script>
+  <script src="/recipes.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/" data-nav><span class="sunrise" aria-hidden="true"></span>Sunset Shelf</a>
+      <nav aria-label="Main navigation">
+        <a href="/" data-nav>Home</a>
+        <a href="/recipes" data-nav>Recipes</a>
+        <a href="/reviews" data-nav>Book reviews</a>
+        <a href="/journal" data-nav>Journal</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="theme" id="theme" aria-label="Switch to dark mode">☾</button>
+        <a class="studio-link" data-nav hidden>Studio</a>
+      </div>
+    </div>
+  </header>
+  <main class="shell" id="main" tabindex="-1">
+    <p role="status">Loading Sunset Shelf…</p>
+  </main>
+  <footer class="shell footer"><a class="brand" href="/" data-nav><span class="sunrise" aria-hidden="true"></span>Sunset Shelf</a></footer>
+</body>
+</html>
